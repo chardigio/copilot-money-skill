@@ -1,6 +1,6 @@
 ---
 name: copilot-money
-description: Query and analyze personal finance data from the Copilot Money Mac app. Use when the user asks about their spending, transactions, account balances, budgets, recurring charges, net worth, investments, or financial trends from Copilot Money.
+description: Queries and analyzes personal finance data from the Copilot Money Mac app, read-only, with the same rules the app uses for its totals. Use when the user asks about their spending, transactions, account balances, budgets, recurring charges, net worth, investments, cash flow, or financial trends, or names Copilot Money.
 ---
 
 # Copilot Money
